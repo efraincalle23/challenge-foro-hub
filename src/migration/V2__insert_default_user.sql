@@ -1,0 +1,1 @@
+INSERT INTO users (login, password) VALUES ('user@forohub.com', '$2a$10$Wq31.tLq7Q50v3s7X5q8Q.sK9vG/R.k/0nF.9pW4v.P.6.fG2yH8G');

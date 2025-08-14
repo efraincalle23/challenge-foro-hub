@@ -1,0 +1,17 @@
+CREATE TABLE users (
+    id BIGINT NOT NULL AUTO_INCREMENT,
+    login VARCHAR(100) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    PRIMARY KEY (id)
+);
+
+CREATE TABLE topics (
+    id BIGINT NOT NULL AUTO_INCREMENT,
+    title VARCHAR(255) NOT NULL UNIQUE,
+    message TEXT NOT NULL UNIQUE,
+    creation_date DATETIME NOT NULL,
+    status VARCHAR(50) NOT NULL,
+    author VARCHAR(100) NOT NULL,
+    course VARCHAR(100) NOT NULL,
+    PRIMARY KEY (id)
+);
